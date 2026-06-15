@@ -1,0 +1,2 @@
+# pure-repo
+store something
