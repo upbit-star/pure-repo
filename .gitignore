@@ -1,0 +1,11 @@
+# 1. 忽略 Windows 的缩略图缓存（极其重要）
+Thumbs.db
+ehthumbs.db
+
+# 2. 忽略 Windows 的文件夹配置文件
+Desktop.ini
+
+# 3. 忽略各种软件运行时的临时垃圾和日志
+*.log
+*.tmp
+*.bak
